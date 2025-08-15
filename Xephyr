@@ -1,0 +1,4 @@
+Xephyr -br -ac -noreset -screen 1280x720 :1 &
+
+For testin qtile config
+DISPLAY=:1 qtile "/PATH/TO/TEST-CONFIG"
